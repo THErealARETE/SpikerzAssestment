@@ -1,0 +1,5 @@
+[
+  { "id": "UCch1", "snippet": { "title": "Ellesse Official", "customUrl": "@ellesse" } },
+  { "id": "UCch2", "snippet": { "title": "Ellesse Sports",   "customUrl": "@ellesse-sports" } },
+  { "id": "UCch3", "snippet": { "title": "Ellesse Studio",  "customUrl": "@ellesse-studio" } }
+]
